@@ -47,6 +47,7 @@
 
       const container = document.getElementById("detail-container");
 
+      // Point 5 & 6: Link repository dinamis dan Live Demo dihilangkan
       container.innerHTML = `
         <div class="row g-4">
           <div class="col-lg-8">
@@ -81,8 +82,10 @@
                 </div>
               </div>
               <div class="d-grid gap-2 mt-4">
-                <a href="${project.repoUrl}" target="_blank" class="btn btn-outline-cyan font-mono"><i class="bi bi-github me-2"></i>Repository Kode</a>
-                <a href="${project.demoUrl}" target="_blank" class="btn btn-cyan font-mono"><i class="bi bi-box-arrow-up-right me-2"></i>Live Demo</a>
+                <!-- Point 5: Hanya menampilkan tombol Repository Kode -->
+                <a href="${project.repoUrl || 'https://github.com/search?q=' + encodeURIComponent(project.title)}" target="_blank" class="btn btn-outline-cyan font-mono">
+                  <i class="bi bi-github me-2"></i>Buka Repository Kode
+                </a>
               </div>
             </div>
           </div>

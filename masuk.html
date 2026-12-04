@@ -44,12 +44,17 @@
 
   <script src="js/main.js"></script>
   <script>
+    // Poin 1: Notifikasi saat berhasil masuk
     document.getElementById("login-form").addEventListener("submit", (e) => {
       e.preventDefault();
       const user = document.getElementById("username").value;
       localStorage.setItem("codecraft_user", user);
-      alert(`Selamat datang kembali, ${user}!`);
-      window.location.href = "index.html";
+      
+      showNotification(`Selamat datang kembali, ${user}!`);
+      
+      setTimeout(() => {
+        window.location.href = "index.html";
+      }, 1000);
     });
   </script>
 </body>

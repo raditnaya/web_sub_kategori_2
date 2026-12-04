@@ -1,34 +1,39 @@
-# CODECRAFT - Galeri & Developer Showcase Indonesia
+# 📝 Changelog & Riwayat Perubahan - CODECRAFT
 
-**CODECRAFT** adalah platform Multi-Page Application (MPA) modern yang dirancang khusus sebagai wadah showcase portofolio proyek software, aplikasi web, tools open-source, dan karya teknologi buatan developer Indonesia. 
-
-Aplikasi ini dibangun menggunakan **HTML5**, **CSS3**, dan **Vanilla JavaScript (ES6+)** dengan tema visual *Dark Mode / IDE Aesthetic*.
+Dokumen ini mencatat seluruh pembaruan, perbaikan fitur, dan penyesuaian antarmuka (*UI/UX*) yang telah diterapkan pada platform **CODECRAFT - Galeri & Developer Showcase Indonesia**.
 
 ---
 
-## 🚀 Fitur Utama
+## 🚀 Pembaruan Terbaru (Latest Updates)
 
-- **Theme IDE Modern & Dark Mode**: Tampilan estetik ala *code editor* dengan skema warna dark mode (`#0d1117`), aksen Neon Cyan, dan font *monospace* (Fira Code).
-- **Pencarian & Filter Instan (Real-time)**: Melakukan pencarian proyek berdasarkan judul, nama pengembang, atau *tech stack*, serta filter instan berdasarkan kategori (*Web App*, *Mobile App*, *CLI / Tools*).
-- **Detail Proyek Dinamis (URL Routing)**: Menggunakan parameter query URL (`detail.html?id=X`) untuk menampilkan screenshot, deskripsi teknis, serta repositori kode.
-- **Unggah Proyek dengan Pratinjau Drag & Drop**: Fitur unggah proyek baru yang mendukung fitur pratinjau gambar instan menggunakan `FileReader` API.
-- **Manajemen Sesi & Sinkronisasi Data**: Seluruh data proyek baru dan sesi autentikasi pengguna tersimpan secara otomatis menggunakan `localStorage`.
-- **Spotlight Developer**: Direktori untuk menampilkan profil pengembang software dan karya-karyanya.
+### 1. 🔔 Sistem Notifikasi Interaktif
+- **Pembaruan**: Ditambahkan komponen toast notifikasi otomatis setiap kali pengguna berhasil melakukan **Masuk/Login** sesi maupun setelah **Mengunggah Proyek Baru**.
+
+### 2. 🖼️ Pratinjau Gambar Dinamis (Dropzone)
+- **Pembaruan**: Kotak area unggah (*dropzone*) dengan teks *"Klik atau tarik file gambar ke sini"* akan otomatis hilang/sembunyi begitu gambar pratinjau berhasil dimuat.
+- **Fitur Tambahan**: Tombol **"Ganti Gambar"** disematkan di bawah pratinjau untuk memudahkan penggantian file sebelum formulir disubmit.
+
+### 3. ⚖️ Keseimbangan Tata Letak Form Unggah
+- **Pembaruan**: Baris elemen **Kategori Proyek** dan **Teknologi / Framework Utama** disesuaikan menggunakan penyejajar vertikal grid Bootstrap (`align-items-end`) agar tampil seimbang dan proporsional pada layar desktop maupun mobile.
+
+### 4. 🎛️ Perbaikan Posisi & Tampilan Tombol Detail
+- **Pembaruan**: Tombol **"Detail"** pada card proyek di halaman Galeri kini diposisikan secara rapi di pojok kanan bawah card, lengkap dengan ikon navigasi panah (`<i class="bi bi-chevron-right"></i>`).
+
+### 5. 🔗 Pengelolaan Tautan Repositori & Penghapusan Live Demo
+- **Pembaruan**: 
+  - Tombol **Live Demo** pada halaman detail proyek telah dihapus untuk menghindari tautan mati.
+  - Ditambahkan kolom input **Link Repository GitHub / GitLab** pada halaman `unggah.html`.
+  - Jika link repositori dikosongkan saat unggah, sistem otomatis mengarahkan tautan ke halaman pencarian repositori GitHub berdasarkan judul proyek.
+
+### 6. 👥 Interaksi Tombol "Ikuti" Kreator
+- **Pembaruan**: Tombol **"Ikuti"** pada halaman `kreator.html` kini bersifat interaktif (*toggle*). Ketika diklik, teks dan ikon berubah menjadi **"Sudah Mengikuti"** dengan perubahan warna tombol secara instan serta memunculkan notifikasi sukses.
 
 ---
 
-## 📁 Struktur Folder Proyek
+## 📅 Riwayat Versi (*Version History*)
 
-```text
-codecraft-multipage/
-├── css/
-│   └── style.css       # Style kustom (IDE Aesthetic & Dark Mode)
-├── js/
-│   └── main.js         # Handler localStorage, state, dan logika autentikasi
-├── index.html          # 1. Beranda (Hero section & Trending Projects)
-├── galeri.html         # 2. Galeri Proyek (Pencarian & Filter)
-├── detail.html         # 3. Detail Proyek Dinamis (Query URL Router)
-├── kreator.html        # 4. Spotlight Developer Directory
-├── unggah.html         # 5. Form Unggah Proyek Baru (Drag & Drop Screenshot)
-├── masuk.html          # 6. Halaman Autentikasi / Login Sederhana
-└── README.md           # Dokumentasi Proyek
+| Versi | Tanggal | Ringkasan Perubahan |
+| :--- | :--- | :--- |
+| **v1.2.0** | Maret 2026 | Penambahan toggle status ikuti kreator, perbaikan tata letak form unggah, dan integrasi notifikasi toast. |
+| **v1.1.0** | Februari 2026 | Pembaruan sistem input repositori GitHub, perbaikan dropzone gambar pratinjau, dan pembersihan tautan demo. |
+| **v1.0.0** | Januari 2026 | Rilis perdana platform CODECRAFT dengan arsitektur Multi-Page Application (MPA) & *LocalStorage* state. |
